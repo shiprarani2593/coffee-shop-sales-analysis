@@ -72,5 +72,21 @@ Aggregation and analysis using GROUP BY, CASE, and WINDOW FUNCTIONS
 Building interactive dashboards in Power BI
 
 Translating SQL outputs into business insights
+
 ALTER TABLE coffee_shop_sales MODIFY COLUMN transaction_time TIME;
+
+
+## 💬 Author
+**Shipra Rani**  
+🔗 [GitHub Profile](https://github.com/shiprarani2593)  
+💼 Tools: MySQL | Power BI | Excel  
+📧 Contact: shiprarani2593@gmail.com  
+
+If you found this project helpful, ⭐ Star this repository!
+
+
+
+
+
+
 
